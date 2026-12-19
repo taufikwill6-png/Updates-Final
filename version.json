@@ -1,6 +1,6 @@
 {
-    "version": "1.0.12",
+    "version": "1.0.13",
     "bundle_url": "https://raw.githubusercontent.com/taufikwill6-png/Updates-Final/main/app_bundle.zip",
-    "sha256": "269497c11027ab0976608fba54c91e1e08e75bc537e98299cf58213fa27816dc",
-    "notes": "guarder fix fast with movement"
+    "sha256": "ebbfc88939ff56bbcc4fcd452ba05d8e5689eabe048b45d485708bf0f961d7b9",
+    "notes": "test fast move"
 }
