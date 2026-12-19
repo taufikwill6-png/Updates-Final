@@ -1,6 +1,6 @@
 {
-    "version": "1.0.3",
+    "version": "1.0.4",
     "bundle_url": "https://raw.githubusercontent.com/taufikwill6-png/Updates-Final/main/app_bundle.zip",
-    "sha256": "a72a9e774ab46f15afefeef6de5ecdec37ca8c63f47230172c6d0f763dc53683",
-    "notes": "Hapus Loot Drop"
+    "sha256": "1dff25e8ca5d2f3fd5af31adc607c77a9b80b1827cba3793ad98543267e02af8",
+    "notes": "Fix Egg consumable"
 }
