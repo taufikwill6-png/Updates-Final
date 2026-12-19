@@ -1,6 +1,6 @@
 {
-    "version": "1.0.6",
+    "version": "1.0.7",
     "bundle_url": "https://raw.githubusercontent.com/taufikwill6-png/Updates-Final/main/app_bundle.zip",
-    "sha256": "498af8b657051e332906aba12dd8ba675eb45dd0ddc165cc009f02b6ac5d7d14",
-    "notes": "fix kill area jalur patrol"
+    "sha256": "ff2ff4ac3b2f6d65cb1b84735cab7c0723f10563ed997d10d8d8ebdd596f48e1",
+    "notes": "Fix bug serang jalur patrol"
 }
