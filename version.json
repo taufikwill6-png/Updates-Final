@@ -1,6 +1,6 @@
 {
-    "version": "1.0.4",
+    "version": "1.0.5",
     "bundle_url": "https://raw.githubusercontent.com/taufikwill6-png/Updates-Final/main/app_bundle.zip",
-    "sha256": "1dff25e8ca5d2f3fd5af31adc607c77a9b80b1827cba3793ad98543267e02af8",
-    "notes": "Fix Egg consumable"
+    "sha256": "84ec6bd696c92d042ef87a3ee4827c60b442cea1ba880bf55e2802f4fcd159c2",
+    "notes": "Fix Egg refill"
 }
