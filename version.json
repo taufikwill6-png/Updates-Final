@@ -1,6 +1,6 @@
 {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "bundle_url": "https://raw.githubusercontent.com/taufikwill6-png/Updates-Final/main/app_bundle.zip",
-    "sha256": "84ec6bd696c92d042ef87a3ee4827c60b442cea1ba880bf55e2802f4fcd159c2",
-    "notes": "Fix Egg refill"
+    "sha256": "498af8b657051e332906aba12dd8ba675eb45dd0ddc165cc009f02b6ac5d7d14",
+    "notes": "fix kill area jalur patrol"
 }
