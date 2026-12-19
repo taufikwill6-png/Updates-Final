@@ -1,6 +1,6 @@
 {
     "version": "1.0.1",
-    "bundle_url": "https://raw.githubusercontent.com/USERNAME/REPO/main/updates/app_bundle.zip",
-    "sha256": "22e1067d43679ebda56bb23032eef0b9f3781948c4c1eab4099227f6e9f9fd26",
-    "notes": "Test remote bundle"
+    "bundle_url": "https://raw.githubusercontent.com/taufikwill6-png/Updates-Final/main/app_bundle.zip",
+    "sha256": "33ef1440dd77bad35edf40cef6f687fd372ff7f4edd18f11dbff46d8771f7a83",
+    "notes": "Initial auto-update release"
 }
