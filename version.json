@@ -1,0 +1,6 @@
+{
+    "version": "1.0.1",
+    "bundle_url": "https://raw.githubusercontent.com/USERNAME/REPO/main/updates/app_bundle.zip",
+    "sha256": "22e1067d43679ebda56bb23032eef0b9f3781948c4c1eab4099227f6e9f9fd26",
+    "notes": "Test remote bundle"
+}
