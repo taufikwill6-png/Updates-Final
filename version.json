@@ -1,6 +1,6 @@
 {
-    "version": "1.0.1",
+    "version": "1.0.3",
     "bundle_url": "https://raw.githubusercontent.com/taufikwill6-png/Updates-Final/main/app_bundle.zip",
-    "sha256": "33ef1440dd77bad35edf40cef6f687fd372ff7f4edd18f11dbff46d8771f7a83",
-    "notes": "Initial auto-update release"
+    "sha256": "a72a9e774ab46f15afefeef6de5ecdec37ca8c63f47230172c6d0f763dc53683",
+    "notes": "Hapus Loot Drop"
 }
