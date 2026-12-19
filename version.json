@@ -1,6 +1,6 @@
 {
-    "version": "1.0.8",
+    "version": "1.0.9",
     "bundle_url": "https://raw.githubusercontent.com/taufikwill6-png/Updates-Final/main/app_bundle.zip",
-    "sha256": "40fb59a6d5772d65ce5ca968b9299abb760bf5cac411781a7bf87250a2bccaf4",
-    "notes": "Fix"
+    "sha256": "b9b6fe704ef0b55e49e31414ddb047a1e78a5399b9ee730d3f5210442fcbcd22",
+    "notes": "fix patrol"
 }
