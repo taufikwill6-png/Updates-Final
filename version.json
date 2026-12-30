@@ -1,6 +1,6 @@
 {
-    "version": "1.0.32",
+    "version": "1.0.33",
     "bundle_url": "https://raw.githubusercontent.com/taufikwill6-png/Updates-Final/main/app_bundle.zip",
-    "sha256": "8fd2e21374137141579a62bada0b16d4708905a9e3a716bddaa7fec26d115d70",
-    "notes": "fps test"
+    "sha256": "a2004525dc962c02191185f8b21225c19b811e438bc5f78b20ee90d8c56365ac",
+    "notes": "new fps cap lvl"
 }
