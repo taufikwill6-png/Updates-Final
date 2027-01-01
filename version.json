@@ -1,6 +1,6 @@
 {
-    "version": "1.0.53",
+    "version": "1.0.54",
     "bundle_url": "https://raw.githubusercontent.com/taufikwill6-png/Updates-Final/main/app_bundle.zip",
-    "sha256": "5231d31b2560a3a168fb439ee9abd723e13736ce5696f0394d893f3183c8d742",
-    "notes": "update share event"
+    "sha256": "bbe6ca7c506bfe87ad8ac2144dc0a650763fe8a2f529ebb8f24c7079346f2daf",
+    "notes": "test bar"
 }
