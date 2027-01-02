@@ -1,6 +1,8 @@
 {
-    "version": "1.0.60",
+    "version": "1.0.62",
     "bundle_url": "https://raw.githubusercontent.com/taufikwill6-png/Updates-Final/main/app_bundle.zip",
-    "sha256": "7e36dd951cffee87cafc90db409e625763ace5cf1ac4016abcc035ff73cf324d",
-    "notes": "test"
+    "sha256": "6c70c9d6211ff4bce84eae36820b500ae6df2624739f73675f0d7beef8b9ce4e",
+    "notes": "baru aja",
+    "python_version": "3.11",
+    "pyc_magic": "a70d0d0a"
 }
