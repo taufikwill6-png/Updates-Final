@@ -1,8 +1,8 @@
 {
-    "version": "1.0.62",
+    "version": "1.0.63",
     "bundle_url": "https://raw.githubusercontent.com/taufikwill6-png/Updates-Final/main/app_bundle.zip",
-    "sha256": "6c70c9d6211ff4bce84eae36820b500ae6df2624739f73675f0d7beef8b9ce4e",
-    "notes": "baru aja",
+    "sha256": "4088a0c9a1ef4f5f663e76b49855506be9c4f8aab8936bfb77dbfb30746bacc5",
+    "notes": "perbaikan",
     "python_version": "3.11",
     "pyc_magic": "a70d0d0a"
 }
