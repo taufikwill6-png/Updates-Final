@@ -1,6 +1,6 @@
 {
-    "version": "1.0.55",
+    "version": "1.0.56",
     "bundle_url": "https://raw.githubusercontent.com/taufikwill6-png/Updates-Final/main/app_bundle.zip",
-    "sha256": "7cf78006666c0ddbb1a48fdb53d619776bb81de61a8202af5d2df4c69467bd22",
-    "notes": "claim all mail"
+    "sha256": "b8bc55e816c5edfaa690cfb2dcc40914e41634c3f29cdd327d1240d760b4ae0c",
+    "notes": "auto reply"
 }
